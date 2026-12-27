@@ -1,0 +1,23 @@
+Pokec
+Copyright (c) 2026 TamiSan. All rights reserved.
+
+Pokec is free to download and use in World of Warcraft.
+
+Without the prior written permission of the author you may not:
+  - copy, re-upload or redistribute Pokec or any part of its code,
+  - publish modified versions or other addons based on its code,
+  - sell it or include it in paid packages.
+
+Personal changes to your own installed copy, for your own use only, are fine.
+
+Contact: addon.maker.feedback@gmail.com
+
+Bundled libraries
+-----------------
+The Libs folder contains libraries by other authors. They are NOT covered by the notice above
+and remain under their own licenses:
+  - LibStub - public domain
+  - CallbackHandler-1.0 - Ace3 Development Team, BSD-style license (Libs/CallbackHandler-1.0/LICENSE.txt)
+  - LibDataBroker-1.1 - tekkub and contributors, distributed for embedding
+  - LibDBIcon-1.0 - funkehdude and contributors, distributed for embedding
+  - LibSharedMedia-3.0 - Elkano and contributors, GNU LGPL v2.1
