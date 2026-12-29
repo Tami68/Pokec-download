@@ -57,7 +57,7 @@ If the installer cannot find the game, it asks for the folder: paste it (or drag
 ### ⚡ Fits your habits
 - **Whisper from the player menu** (right-click a player → Whisper), or reply the way you always do, and the conversation opens in Pokec – the existing one if you already talked.
 - Link an item from your bags or a **quest** (quest log or tracker) the usual way to send it as a clickable link.
-- **Leave the line after sending** (setting): Enter sends and the keys go back to the game at once; off, you stay in the line and keep writing.
+- **Leave the line after sending** (setting, on by default): Enter sends and the keys go back to the game at once; off, you stay in the line and keep writing.
 - **Leave the line in combat** (setting, on by default): a fight takes the keyboard back for your skills; off, you keep typing until Esc or Enter.
 - **Text size** (setting): make the messages and the input line bigger or smaller.
 - An unfinished message stays in the input line until you send it. In the floating window one **Esc** shrinks it to the bubble; **Esc** also closes the settings.
